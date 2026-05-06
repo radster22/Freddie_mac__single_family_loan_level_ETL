@@ -1,0 +1,11 @@
+services:
+  etl_pipeline:
+    build: .
+    container_name: afe_mortgage_pipeline
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    # Standard ports for Spark UI to monitor shuffles
+    ports:
+      - "4040:4040"

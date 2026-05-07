@@ -1,4 +1,6 @@
-data/raw/*
+data/*
 .env
 requirements.txt
 .vscode/
+extract/__pycache__/
+*.py[cod]

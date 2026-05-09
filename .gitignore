@@ -4,3 +4,5 @@ requirements.txt
 .vscode/
 extract/__pycache__/
 *.py[cod]
+rsa_key.p8
+rsa_key.pub
